@@ -1,4 +1,4 @@
-Sentiment_Analysis_Product/
+# Sentiment_Analysis_Product/
 │── config/                        # Installation and configuration  
 │   │── requirements.txt           # Dependencies and libraries  
 │   │── loggingconfig.py           # Configure logging to show and store logs  
