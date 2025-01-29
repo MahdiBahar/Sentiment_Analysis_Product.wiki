@@ -2,13 +2,13 @@ Welcome to the Sentiment_Analysis_Product wiki!
 
 ## 📌 Features
 ### ✅ Current Features
-✔ Scraping banking app reviews from Café Bazaar using Selenium.
-✔ Sentiment classification using Persian NLP models.
-✔ Translation-based classification enhancement for Mixed and No Sentiment cases.
-✔ Database integration with PostgreSQL.
-✔ Daily app information update with scheduled tasks.
-✔ Logging system for tracking tasks, errors, and updates.
-✔ RPC (Remote Procedure Call) server for client-server communication.
+✔ Scraping banking app reviews from Café Bazaar using Selenium.  
+✔ Sentiment classification using Persian NLP models.  
+✔ Translation-based classification enhancement for Mixed and No Sentiment cases.  
+✔ Database integration with PostgreSQL.  
+✔ Daily app information update with scheduled tasks.  
+✔ Logging system for tracking tasks, errors, and updates.  
+✔ RPC (Remote Procedure Call) server for client-server communication.  
 
 ### 🔄 Upcoming Enhancements
 🛠 Add a select all apps button in the panel.
