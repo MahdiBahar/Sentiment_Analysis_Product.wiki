@@ -1,17 +1,23 @@
 Welcome to the Sentiment_Analysis_Product wiki!
 
-In this page we want to explain the development process of project
+## 📌 Features
+### ✅ Current Features
+✔ Scraping banking app reviews from Café Bazaar using Selenium.
+✔ Sentiment classification using Persian NLP models.
+✔ Translation-based classification enhancement for Mixed and No Sentiment cases.
+✔ Database integration with PostgreSQL.
+✔ Daily app information update with scheduled tasks.
+✔ Logging system for tracking tasks, errors, and updates.
+✔ RPC (Remote Procedure Call) server for client-server communication.
 
-* In the future, add a button to select all apps in panel page.
+### 🔄 Upcoming Enhancements
+🛠 Add a select all apps button in the panel.
+🛠 Display the number of analyzed comments in the details section.
+🛠 Show more than three comparison cards for different banking apps.
+🛠 Implement N-Gram analysis for deeper insights.
+🛠 Introduce question-based sentiment analysis (e.g., "What do you think about the UI?").
+🛠 Display a daily app crawling status report on the home page.
+🛠 Create a detailed report page to compare multiple apps.
+🛠 Expand the recommender system for business decision-making.
 
-* Add the number of comment which are considered for sentiment analysis in details part.
 
-* One of the suggestion is that consider more than three cards to compare different sentiments of applications.
-
-* In the future, we have to consider N-Grams to show and get inside from comments.
-
-* We can consider a question (for example: What is your idea about UI ) to get sentiment about that question
-
-* We have to put a short report about the situation of daily crawling apps. We want to show to the user that our daily app info update is working. For this reason, we put the number of daily app crawling and the date are shown to the user in the home page.
-
-* We can have a report page to give the user a report to compare different apps.
